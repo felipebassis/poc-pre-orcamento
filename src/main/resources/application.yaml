@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: poc-mila-impressagem
+  servlet:
+    multipart:
+      max-file-size: 100MB
+
+      max-request-size: 1GB
